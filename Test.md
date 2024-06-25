@@ -9,6 +9,10 @@
 
 - [Daniel](https://drive.google.com/file/d/1M6Tz6cb8kZwtLEcIKs27dyecFz1aVsah/view?usp=sharing)
 
+## Usability testing:
+
+- [Ivayla](https://drive.google.com/file/d/1nGiCAxALTpB0kQAQaImvwzOEZOHcTeAc/view?usp=sharing)
+
 ## Testings report:
 
 - [Testing report](https://github.com/user-attachments/files/15968795/Testing.report.pdf)
