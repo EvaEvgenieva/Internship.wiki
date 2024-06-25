@@ -11,6 +11,6 @@
 
 ## Testings report:
 
-- [Testing report.pdf](https://github.com/user-attachments/files/15968795/Testing.report.pdf)
+- [Testing report](https://github.com/user-attachments/files/15968795/Testing.report.pdf)
 
 <img width="592" alt="Screenshot 2024-06-25 at 11 48 28" src="https://github.com/EvaEvgenieva/Internship/assets/103180859/3c876c32-c4f5-4ab3-bbe5-9b0c62b1787d">
