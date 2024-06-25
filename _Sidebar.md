@@ -2,12 +2,12 @@
 
 [Plan](Plan)
 
-[Research](Home/Research)
+[Research](Research)
 
-[Design](Home/Design)
+[Design](Design)
 
-[Develop](Home/Develop)
+[Develop](Develop)
 
-[Test](Home/Test)
+[Test](Test)
 
-[Evaluate](Home/Evaluate)
+[Evaluate](Evaluate)
