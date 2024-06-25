@@ -11,5 +11,4 @@
 
 ## Portfolio document
 
-[Final portfolio](uploads/aeca4a291855e8841cfd306aefc9433f/Portfolio_Final_Eva.pdf)
-
+[Final portfolio](https://github.com/user-attachments/files/15968244/Portfolio_Eva_Intern5-CMK.pdf)
