@@ -50,11 +50,16 @@ Here, the elements were interactive because the user is able to put them where t
 
 ## Iteration 3:
 
+https://github.com/EvaEvgenieva/Internship/assets/103180859/a10982f8-6356-4bda-9641-470ce2778a17
+
+I used Axure RP as a new method to create this drag and drop function, but in the end we did not need it at all.
+## Iteration 4:
+
 <img width="921" alt="iteration 3" src="https://github.com/EvaEvgenieva/Internship/assets/103180859/b9ec22dc-1643-4ca0-b6b2-9025b31c1eaa">
 
 One of my mentors, Wietse, suggested to do it like a timetable because this would be easy to scan at a glance and to find the exact information the user is looking for. It turned out a bit boring so we continued our journey to find the best solution possible. Also, he suggested that for the project that they want to implement it "Live Blueprints", service blueprint that is connected to the customer journey map would help them so much so I had to find a way to implement it in my design.
 
-## Iteration 4:
+## Iteration 5:
 
 <img width="498" alt="iteration 4" src="https://github.com/EvaEvgenieva/Internship/assets/103180859/f7f5aa82-4ab0-42c8-a15f-80d556d48a17">
 
