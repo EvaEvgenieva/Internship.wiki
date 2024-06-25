@@ -2,12 +2,12 @@
 
 ## A/B testings
 
-- Daniel: https://drive.google.com/file/d/1-E2RCJkQdURXhwSLVzr10bv3t_ZTriR8/view?usp=sharing
-- Ivayla: https://drive.google.com/file/d/14SyGpbkc29tKZxj1r6ih_RI3vjPb3VKh/view?usp=sharing
+- [Daniel](https://drive.google.com/file/d/1-E2RCJkQdURXhwSLVzr10bv3t_ZTriR8/view?usp=sharing)
+- [Ivayla](https://drive.google.com/file/d/14SyGpbkc29tKZxj1r6ih_RI3vjPb3VKh/view?usp=sharing)
 
 ## Five-seconds testings:
 
-- Daniel: https://drive.google.com/file/d/1M6Tz6cb8kZwtLEcIKs27dyecFz1aVsah/view?usp=sharing
+- [Daniel](https://drive.google.com/file/d/1M6Tz6cb8kZwtLEcIKs27dyecFz1aVsah/view?usp=sharing)
 
 ## Testings report:
 
