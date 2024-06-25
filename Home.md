@@ -2,12 +2,12 @@
 
 ## Table of Contents
 
-- [Plan](https://git.fhict.nl/I476144/internship-portfolio/-/wikis/Home/Plan)
-- [Research](https://git.fhict.nl/I476144/internship-portfolio/-/wikis/Home/Research)
-- [Design](https://git.fhict.nl/I476144/internship-portfolio/-/wikis/Home/Design)
-- [Develop](https://git.fhict.nl/I476144/internship-portfolio/-/wikis/Home/Develop)
-- [Test](https://git.fhict.nl/I476144/internship-portfolio/-/wikis/Home/Test)
-- [Evaluate](https://git.fhict.nl/I476144/internship-portfolio/-/wikis/Home/Evaluate)
+- [Plan](https://github.com/EvaEvgenieva/Internship/wiki/Plan)
+- [Research](https://github.com/EvaEvgenieva/Internship/wiki/Research)
+- [Design](https://github.com/EvaEvgenieva/Internship/wiki/Design)
+- [Develop](https://github.com/EvaEvgenieva/Internship/wiki/Develop)
+- [Test](https://github.com/EvaEvgenieva/Internship/wiki/Test)
+- [Evaluate](https://github.com/EvaEvgenieva/Internship/wiki/Evaluate)
 
 ## Portfolio document
 
