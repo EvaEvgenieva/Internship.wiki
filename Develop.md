@@ -16,7 +16,7 @@ Link to the prototype:
 
 When choosing colour palette, I also did a `Colour Blindness test` to gather insights of the accessibility and how people would see the design, and if they would be able to distinguish different colours. These are the results:
 
-- [Color blindness test.pdf](https://github.com/user-attachments/files/15968767/Color.blindness.test.pdf)
+- [Color blindness test](https://github.com/user-attachments/files/15968767/Color.blindness.test.pdf)
 
 
 
