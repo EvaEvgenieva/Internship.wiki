@@ -18,7 +18,7 @@ This is the whole research I did throughout this phase where you can find inform
 - Intuitive and user-friendly design
 - Real-time data tracking and analysis
 
-* [Primary_Research_Eva.pdf](https://github.com/user-attachments/files/15968329/Primary_Research_Eva.pdf)
+* [Primary research](https://github.com/user-attachments/files/15968329/Primary_Research_Eva.pdf)
 
 `User preferences insights:`
 
@@ -38,7 +38,7 @@ This is the whole research I did throughout this phase where you can find inform
 
 ## CMD Methods used:
 
-![Green Minimalist Problem and Solution Table Graph](https://github.com/EvaEvgenieva/Internship/assets/103180859/0c87214d-bab2-4c20-905d-7493a4d4b806)
+![CMD used](https://github.com/EvaEvgenieva/Internship/assets/103180859/0c87214d-bab2-4c20-905d-7493a4d4b806)
 
 
 `Additional resources:`
@@ -69,8 +69,8 @@ This is the whole research I did throughout this phase where you can find inform
 
 ## Interview transcripts
 
-* [Interview Transcript Yavor.pdf](https://github.com/user-attachments/files/15968415/Interview.Transcript.Yavor.pdf)
-* [Expert Interview Transcript.pdf](https://github.com/user-attachments/files/15968418/Expert.Interview.Transcript.pdf)
+* [Interview Transcript](https://github.com/user-attachments/files/15968415/Interview.Transcript.Yavor.pdf)
+* [Expert Interview Transcript](https://github.com/user-attachments/files/15968418/Expert.Interview.Transcript.pdf)
 
 
 
